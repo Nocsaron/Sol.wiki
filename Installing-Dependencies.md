@@ -57,7 +57,7 @@ We **highly** recommend using a package manager to install all required packages
 3. Configure
   * `./configure --prefix=$HOME`
 4. Compile and Install
-  *`make; make install;`
+  * `make; make install;`
 
 ## Geos
 ## GDAL_Grass Plugin
