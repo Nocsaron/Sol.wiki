@@ -10,4 +10,10 @@ To use Sol you must have access to a computer system with a public facing ip.  T
 * Python 2.7
 
 ##Worker Node
-*GRASS
+* GRASS
+  * GDAL
+    * Proj_4
+    * NetCDF4
+  * GDAL_GRASS Plugin
+* CCTools
+* bash
