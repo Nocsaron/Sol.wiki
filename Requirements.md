@@ -7,7 +7,7 @@ To use Sol you must have access to a computer system with a public facing ip.  T
 * CCTools (Release Candidate 4.3az)
 * Python 2.7
 
-##Worker Node
+###Worker Node
 * GRASS (Testing with 6.4.4)
   * GDAL (1.11.1)
     * Proj_4 (4.8.0)
