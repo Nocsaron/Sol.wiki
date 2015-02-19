@@ -1,6 +1,7 @@
 Sol is not solely the work of one man.  Sol has its roots in a proof of concept program created by members of the Fall 2014 Applied Cyberinfrastructure Concepts (ACIC) course at the University of Arizona.  Here follows a list of all individuals who had a hand in the creation of Sol.
 
 Paid for by a grant from the Critical Zone Observatory.
+Principle Investigator: Jon Pelletier
 
 Department: UA Geosciences
 
