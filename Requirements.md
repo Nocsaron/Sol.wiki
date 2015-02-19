@@ -14,7 +14,7 @@ To use Sol you must have access to a computer system with a public facing ip.  T
     * NetCDF4 (4.3.2)
       * ZLib (1.2.8)
       * HDF5 (1.8.9)
-  *Geos (3.4.2)
+  * Geos (3.4.2)
   * GDAL_GRASS Plugin (1.4.3)
 * CCTools (Release Candidate 4.3az)
 * bash
