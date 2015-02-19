@@ -11,4 +11,4 @@
 * [[Reference]]
 * [[FAQ]]
 
-* Credits
+* [[Credits]]
