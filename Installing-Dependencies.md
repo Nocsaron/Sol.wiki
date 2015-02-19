@@ -1,5 +1,5 @@
 #Install Dep
-* [CCTools](#CCTools)
+* [CCTools](#cctools)
 * HDF5
 * ZLib
 * NetCDF4
