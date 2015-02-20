@@ -11,14 +11,14 @@ r.sun.distributed specifically calculates a years worth solar insulation models 
 r.sun.distributed will store its outputs in
 ```
 proj_dir
-+-- global
-|   +-- daily
-|   +-- monthly
-|   +-- annual
-+-- insol
-|   +-- daily
-|   +-- monthly
-|   +-- annual
+└───global
+|   └─── daily
+|   └─── monthly
+|   └─── annual
+└───insol
+    └─── daily
+    └─── monthly
+    └─── annual
 ```
 Notes:
 * The project name will default to "r.sun.dist" if no name is specified
