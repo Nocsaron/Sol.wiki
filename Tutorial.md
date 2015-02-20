@@ -42,7 +42,7 @@ As with r.sun.distributed, r.series.distributed has two step to running, with a 
 
 In order for r.sun.distributed to work correctly, you must point it to the directory created by r.sun.distributed.  This can be done by simply calling r.series.distributed from the proj_dir directory, or by passing it as an argument.
 
-To start a r.series.distributed master node run `r.series.distributed -f [MONTHLY/ANNUAL] -d proj_dir -n "Project Name"
+To start a r.series.distributed master node run `r.series.distributed -f [MONTHLY/ANNUAL] -d proj_dir -n "Project Name"`
 
 You can start workers using the same method as r.sun.distributed.
 
