@@ -1,5 +1,7 @@
 We **highly** recommend using a package manager to install all required packages, except CCTools.  In particular GRASS has many dependencies and installing from source can be a headache.  However, if you do not have permissions to do so, here are guides how to install to your home directory. (Note: These guides are for the general case.  You may need to install more dependencies or link to packages.)
 
+If installing from source, the dependencies may vary widely.
+
 If you will be installing GRASS by hand you must do it in the order presented here.  Modifying could result in the required dependencies not being met.
 
 * [CCTools](#cctools)
