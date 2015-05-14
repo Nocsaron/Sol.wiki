@@ -1,6 +1,6 @@
 Sol is not solely the work of one person.  Sol has its roots in a proof of concept program created by students of the Fall 2014 Applied Cyberinfrastructure Concepts (ACIC) course at the University of Arizona.  Here follows a list of individuals who had a hand in the creation of Sol.
 
-Sol calculates the Effective Energy and Mass Transfer of a digital elevation model, based on the paper by Rasmussen et al. 2015[Quantifying Topographic and Vegetation Effects on the Transfer of Energy and Mass to the Critical Zone](https://www.soils.org/publications/vzj/abstracts/0/0/vzj2014.07.0102?search-result=1)
+Sol calculates the Effective Energy and Mass Transfer of a digital elevation model, based on the paper by Rasmussen et al. (2015) [Quantifying Topographic and Vegetation Effects on the Transfer of Energy and Mass to the Critical Zone](https://www.soils.org/publications/vzj/abstracts/0/0/vzj2014.07.0102?search-result=1)
 
 
 This research was supported in part by the U.S. National Science Foundation Grants EAR-
