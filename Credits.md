@@ -6,10 +6,12 @@ Principle Investigator: J D Pelletier
 
 Department: UA Geosciences
 
-Principle Developers: * N R Callahan
-                      * T L Swetnam
-                      * N Merchant
-                      * E Lyons
+Principle Developers:
+* N R Callahan
+* T L Swetnam
+* N Merchant
+* E Lyons
+
 Developers:
 * K Guerriero
 * M Hume
