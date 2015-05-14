@@ -2,35 +2,27 @@ Sol is not solely the work of one man.  Sol has its roots in a proof of concept 
 
 Paid for by a grant from the Critical Zone Observatory.
 
-Principle Investigator: Jon Pelletier
+Principle Investigator: J D Pelletier
 
 Department: UA Geosciences
 
-Supervisor: Tyson Swetnam, PhD
-
-Software Developer: N R Callahan
-
-ACIC14 Members:
-  * Instructors:
-    * Nirav Merchant, PhD
-    * Eric Lyons, PhD
-  * Group 1:
-    * Daniel Spance
-    * Mike Hume
-    * Munir Jaber
-    * Stephen Kovalsky
-    * Sriharsha Mucheli
-  * Group 2:
-    * Nathan Lin
-    * Tomek Stawicki
-    * Wenli Zhang
-    * Kent Guerriero
-  * Group 3:
-    * N R Callahan
-    * Austin Paine
-    * Daniel Maguire
-    * Justin Mannin
-  * Group 4:
-    * Brayden Streeter
-    * Weifeng Li
-    * Yun Wang
+Principle Developers: * N R Callahan
+                      * T L Swetnam
+                      * N Merchant
+                      * E Lyons
+Developers:
+* K Guerriero
+* M Hume
+* S Kovalsky
+* M Jaber
+* W Li
+* N Lin
+* D Maguire
+* J Mannin
+* S Mucheli
+* A Paine
+* D Spence
+* T Stawicki
+* B Streeter
+* Y Wang
+* W Zhang
