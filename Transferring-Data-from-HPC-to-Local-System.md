@@ -11,6 +11,7 @@
 5. Proceed to enter /xdisk/_username_
 6. Drag and Drop desired files and directories to your local machine
 [[images/copying.png]]
+
 # On Linux Systems:
 1. Log into the hpc system using sftp
 
