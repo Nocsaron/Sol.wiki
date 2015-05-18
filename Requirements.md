@@ -3,11 +3,8 @@ To use Sol you must have access to a computer system with a public facing ip.  T
 
 ##Software Requirements
 
-###Master Node
 * CCTools (Release Candidate 4.3az)
 * Python 2.7
-
-###Worker Node
 * GRASS (Testing with 6.4.4)
   * GDAL (1.11.1)
     * Proj_4 (4.8.0)
@@ -17,4 +14,4 @@ To use Sol you must have access to a computer system with a public facing ip.  T
   * Geos (3.4.2)
   * GDAL_GRASS Plugin (1.4.3)
 * CCTools (Release Candidate 4.3az)
-* bash
+* Bash
