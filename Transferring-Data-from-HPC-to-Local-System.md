@@ -13,14 +13,9 @@
 [[images/copying.png]]
 
 # On Linux Systems:
-1. Log into the hpc system using sftp
-
-`sftp username@login.hpc.arizona.edu`
-
-2. Using the get command, download desired files and directories.  Make sure to use the `-r` option for directories
-
-`get -t /xdisk/username/dem_eemt [Directory on Local System]`
-
-3. Exit sftp using the command
-
+1. Log into the hpc system using sftp  
+`sftp username@login.hpc.arizona.edu`  
+2. Using the get command, download desired files and directories.  Make sure to use the `-r` option for directories  
+`get -t /xdisk/username/dem_eemt [Directory on Local System]`  
+3. Exit sftp using the command  
 `exit`
