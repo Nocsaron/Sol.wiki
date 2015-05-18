@@ -4,6 +4,7 @@ To use Sol you must have access to a computer system with a public facing ip.  T
 ##Software Requirements
 
 * CCTools (Release Candidate 4.3az)
+* iCommands
 * Python 2.7
 * GRASS (Testing with 6.4.4)
   * GDAL (1.11.1)
