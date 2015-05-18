@@ -3,11 +3,13 @@
 **Getting Started**
 * [[Requirements]]
 * [[Installing Dependencies]]
+* [[Using Sol on UA HPC]]
 
 **Support**
-* [[Tutorial]]
 * [[Transferring Data from HPC to Local System]]
+* [[Screen Guide]]
+* [[Modifying Submit Script]]
 * [[Reference]]
-* [[FAQ]]
+
 
 * [[Credits]]
