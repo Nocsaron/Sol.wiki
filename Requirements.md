@@ -13,5 +13,6 @@ To use Sol you must have access to a computer system with a public facing ip.  T
       * HDF5 (1.8.9)
   * Geos (3.4.2)
   * GDAL_GRASS Plugin (1.4.3)
+* Saga GIS
 * CCTools (Release Candidate 4.3az)
 * Bash
