@@ -65,7 +65,8 @@ If you will be installing GRASS by hand you must do it in the order presented he
 4. Compile and Install
   * `make; make install;`
 
-## GDAL
+## GDAL  
+There is a big secret in GDALs source code.  GDAL comes with an internal version of libtiff - specfically BigTIFF, so it can handle tifs greater than 4GB in size. Unfortunately this means that you may need to link to the system install version of libtiff if you want some programs to work.  We ran into this issue on the HPC where Saga was linking against libtiff and GDAL was linked against BigTIFF.  We solved this by linking GDAL against the system libtiff instead.  This is done by adding `--with-libtiff=/usr/lib64` (or `/usr/lib` - system dependent) to the ./configure command.  
 1. Download Source
   * `wget http://download.osgeo.org/gdal/1.11.1/gdal-1.11.1.tar.gz`
 2. Unpack and configure without GRASS, and with netcdf and python
