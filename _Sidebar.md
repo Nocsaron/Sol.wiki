@@ -9,6 +9,7 @@
 * [[Transferring Data from HPC to Local System]]
 * [[Screen Guide]]
 * [[Modifying Submit Script]]
+* [[Sol Commands Manual]]
 * [[Reference]]
 
 
