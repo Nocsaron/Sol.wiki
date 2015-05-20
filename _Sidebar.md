@@ -11,6 +11,4 @@
 * [[Modifying Submit Script]]
 * [[Sol Commands Manual]]
 * [[Reference]]
-
-
 * [[Credits]]
